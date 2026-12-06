@@ -1,3 +1,4 @@
+// Rinusha made this - Navigation from All Desserts to Product Detail 
 import { useState, useMemo, useEffect } from 'react'
 
 const PINK = {
